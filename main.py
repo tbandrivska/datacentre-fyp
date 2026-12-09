@@ -1,6 +1,7 @@
 from scipy.optimize import linprog
 import pulp
 import numpy as np
+import fetch_data
 
 # Sets and time
 gateways = ["GW_East", "GW_Central", "GW_West"]
@@ -217,8 +218,10 @@ for i in datacenters:
 status = model.solve(pulp.PULP_CBC_CMD(msg=False))
 
 print(f"Solver Status: {pulp.LpStatus[status]}")
-print(f"Total Operational Electricity Cost: ${pulp.value(model.objective):,.2f}\n")
-
+print(
+    f"Total Operational Electricity Consumption: "
+    f"{pulp.value(model.objective):,.2f} kWh\n"
+)
 # Aggregated summary per data center
 print(f"{'Data Center':<15} | {'Routed Requests':<15} | {'Total IT Energy (kWh)':<22} | {'Total Facility Cost ($)':<22}")
 print("-" * 80)
