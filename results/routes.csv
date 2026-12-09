@@ -1,0 +1,1153 @@
+scenario,gateway,site,hour,requests
+Uniform,East,Virginia,0,48000.0
+Uniform,East,Virginia,1,36000.0
+Uniform,East,Virginia,2,24000.0
+Uniform,East,Virginia,3,24000.0
+Uniform,East,Virginia,4,36000.0
+Uniform,East,Virginia,5,60000.0
+Uniform,East,Virginia,6,84000.0
+Uniform,East,Virginia,7,108000.0
+Uniform,East,Virginia,8,120000.0
+Uniform,East,Virginia,9,132000.0
+Uniform,East,Virginia,10,138461.53846153847
+Uniform,East,Virginia,11,138461.53846153847
+Uniform,East,Virginia,12,132000.0
+Uniform,East,Virginia,13,132000.0
+Uniform,East,Virginia,14,120000.0
+Uniform,East,Virginia,15,120000.0
+Uniform,East,Virginia,16,108000.0
+Uniform,East,Virginia,17,108000.0
+Uniform,East,Virginia,18,96000.0
+Uniform,East,Virginia,19,84000.0
+Uniform,East,Virginia,20,72000.0
+Uniform,East,Virginia,21,60000.0
+Uniform,East,Virginia,22,48000.0
+Uniform,East,Virginia,23,48000.0
+Uniform,East,Texas,0,0.0
+Uniform,East,Texas,1,0.0
+Uniform,East,Texas,2,0.0
+Uniform,East,Texas,3,0.0
+Uniform,East,Texas,4,0.0
+Uniform,East,Texas,5,0.0
+Uniform,East,Texas,6,0.0
+Uniform,East,Texas,7,0.0
+Uniform,East,Texas,8,0.0
+Uniform,East,Texas,9,0.0
+Uniform,East,Texas,10,5538.461538461561
+Uniform,East,Texas,11,5538.461538461561
+Uniform,East,Texas,12,0.0
+Uniform,East,Texas,13,0.0
+Uniform,East,Texas,14,0.0
+Uniform,East,Texas,15,0.0
+Uniform,East,Texas,16,0.0
+Uniform,East,Texas,17,0.0
+Uniform,East,Texas,18,0.0
+Uniform,East,Texas,19,0.0
+Uniform,East,Texas,20,0.0
+Uniform,East,Texas,21,0.0
+Uniform,East,Texas,22,0.0
+Uniform,East,Texas,23,0.0
+Uniform,East,Arizona,0,0.0
+Uniform,East,Arizona,1,0.0
+Uniform,East,Arizona,2,0.0
+Uniform,East,Arizona,3,0.0
+Uniform,East,Arizona,4,0.0
+Uniform,East,Arizona,5,0.0
+Uniform,East,Arizona,6,0.0
+Uniform,East,Arizona,7,0.0
+Uniform,East,Arizona,8,0.0
+Uniform,East,Arizona,9,0.0
+Uniform,East,Arizona,10,0.0
+Uniform,East,Arizona,11,0.0
+Uniform,East,Arizona,12,0.0
+Uniform,East,Arizona,13,0.0
+Uniform,East,Arizona,14,0.0
+Uniform,East,Arizona,15,0.0
+Uniform,East,Arizona,16,0.0
+Uniform,East,Arizona,17,0.0
+Uniform,East,Arizona,18,0.0
+Uniform,East,Arizona,19,0.0
+Uniform,East,Arizona,20,0.0
+Uniform,East,Arizona,21,0.0
+Uniform,East,Arizona,22,0.0
+Uniform,East,Arizona,23,0.0
+Uniform,East,Washington,0,0.0
+Uniform,East,Washington,1,0.0
+Uniform,East,Washington,2,0.0
+Uniform,East,Washington,3,0.0
+Uniform,East,Washington,4,0.0
+Uniform,East,Washington,5,0.0
+Uniform,East,Washington,6,0.0
+Uniform,East,Washington,7,0.0
+Uniform,East,Washington,8,0.0
+Uniform,East,Washington,9,0.0
+Uniform,East,Washington,10,0.0
+Uniform,East,Washington,11,0.0
+Uniform,East,Washington,12,0.0
+Uniform,East,Washington,13,0.0
+Uniform,East,Washington,14,0.0
+Uniform,East,Washington,15,0.0
+Uniform,East,Washington,16,0.0
+Uniform,East,Washington,17,0.0
+Uniform,East,Washington,18,0.0
+Uniform,East,Washington,19,0.0
+Uniform,East,Washington,20,0.0
+Uniform,East,Washington,21,0.0
+Uniform,East,Washington,22,0.0
+Uniform,East,Washington,23,0.0
+Uniform,Central,Virginia,0,0.0
+Uniform,Central,Virginia,1,0.0
+Uniform,Central,Virginia,2,0.0
+Uniform,Central,Virginia,3,0.0
+Uniform,Central,Virginia,4,0.0
+Uniform,Central,Virginia,5,0.0
+Uniform,Central,Virginia,6,0.0
+Uniform,Central,Virginia,7,0.0
+Uniform,Central,Virginia,8,0.0
+Uniform,Central,Virginia,9,0.0
+Uniform,Central,Virginia,10,0.0
+Uniform,Central,Virginia,11,0.0
+Uniform,Central,Virginia,12,0.0
+Uniform,Central,Virginia,13,0.0
+Uniform,Central,Virginia,14,0.0
+Uniform,Central,Virginia,15,0.0
+Uniform,Central,Virginia,16,0.0
+Uniform,Central,Virginia,17,0.0
+Uniform,Central,Virginia,18,0.0
+Uniform,Central,Virginia,19,0.0
+Uniform,Central,Virginia,20,0.0
+Uniform,Central,Virginia,21,0.0
+Uniform,Central,Virginia,22,0.0
+Uniform,Central,Virginia,23,0.0
+Uniform,Central,Texas,0,48000.0
+Uniform,Central,Texas,1,36000.0
+Uniform,Central,Texas,2,24000.0
+Uniform,Central,Texas,3,24000.0
+Uniform,Central,Texas,4,36000.0
+Uniform,Central,Texas,5,60000.0
+Uniform,Central,Texas,6,84000.0
+Uniform,Central,Texas,7,108000.0
+Uniform,Central,Texas,8,120000.0
+Uniform,Central,Texas,9,132000.0
+Uniform,Central,Texas,10,132923.0769230769
+Uniform,Central,Texas,11,132923.0769230769
+Uniform,Central,Texas,12,132000.0
+Uniform,Central,Texas,13,132000.0
+Uniform,Central,Texas,14,120000.0
+Uniform,Central,Texas,15,120000.0
+Uniform,Central,Texas,16,108000.0
+Uniform,Central,Texas,17,108000.0
+Uniform,Central,Texas,18,96000.0
+Uniform,Central,Texas,19,84000.0
+Uniform,Central,Texas,20,72000.0
+Uniform,Central,Texas,21,60000.0
+Uniform,Central,Texas,22,48000.0
+Uniform,Central,Texas,23,48000.0
+Uniform,Central,Arizona,0,0.0
+Uniform,Central,Arizona,1,0.0
+Uniform,Central,Arizona,2,0.0
+Uniform,Central,Arizona,3,0.0
+Uniform,Central,Arizona,4,0.0
+Uniform,Central,Arizona,5,0.0
+Uniform,Central,Arizona,6,0.0
+Uniform,Central,Arizona,7,0.0
+Uniform,Central,Arizona,8,0.0
+Uniform,Central,Arizona,9,0.0
+Uniform,Central,Arizona,10,11076.923076923093
+Uniform,Central,Arizona,11,11076.923076923093
+Uniform,Central,Arizona,12,0.0
+Uniform,Central,Arizona,13,0.0
+Uniform,Central,Arizona,14,0.0
+Uniform,Central,Arizona,15,0.0
+Uniform,Central,Arizona,16,0.0
+Uniform,Central,Arizona,17,0.0
+Uniform,Central,Arizona,18,0.0
+Uniform,Central,Arizona,19,0.0
+Uniform,Central,Arizona,20,0.0
+Uniform,Central,Arizona,21,0.0
+Uniform,Central,Arizona,22,0.0
+Uniform,Central,Arizona,23,0.0
+Uniform,Central,Washington,0,0.0
+Uniform,Central,Washington,1,0.0
+Uniform,Central,Washington,2,0.0
+Uniform,Central,Washington,3,0.0
+Uniform,Central,Washington,4,0.0
+Uniform,Central,Washington,5,0.0
+Uniform,Central,Washington,6,0.0
+Uniform,Central,Washington,7,0.0
+Uniform,Central,Washington,8,0.0
+Uniform,Central,Washington,9,0.0
+Uniform,Central,Washington,10,0.0
+Uniform,Central,Washington,11,0.0
+Uniform,Central,Washington,12,0.0
+Uniform,Central,Washington,13,0.0
+Uniform,Central,Washington,14,0.0
+Uniform,Central,Washington,15,0.0
+Uniform,Central,Washington,16,0.0
+Uniform,Central,Washington,17,0.0
+Uniform,Central,Washington,18,0.0
+Uniform,Central,Washington,19,0.0
+Uniform,Central,Washington,20,0.0
+Uniform,Central,Washington,21,0.0
+Uniform,Central,Washington,22,0.0
+Uniform,Central,Washington,23,0.0
+Uniform,West,Virginia,0,0.0
+Uniform,West,Virginia,1,0.0
+Uniform,West,Virginia,2,0.0
+Uniform,West,Virginia,3,0.0
+Uniform,West,Virginia,4,0.0
+Uniform,West,Virginia,5,0.0
+Uniform,West,Virginia,6,0.0
+Uniform,West,Virginia,7,0.0
+Uniform,West,Virginia,8,0.0
+Uniform,West,Virginia,9,0.0
+Uniform,West,Virginia,10,0.0
+Uniform,West,Virginia,11,0.0
+Uniform,West,Virginia,12,0.0
+Uniform,West,Virginia,13,0.0
+Uniform,West,Virginia,14,0.0
+Uniform,West,Virginia,15,0.0
+Uniform,West,Virginia,16,0.0
+Uniform,West,Virginia,17,0.0
+Uniform,West,Virginia,18,0.0
+Uniform,West,Virginia,19,0.0
+Uniform,West,Virginia,20,0.0
+Uniform,West,Virginia,21,0.0
+Uniform,West,Virginia,22,0.0
+Uniform,West,Virginia,23,0.0
+Uniform,West,Texas,0,0.0
+Uniform,West,Texas,1,0.0
+Uniform,West,Texas,2,0.0
+Uniform,West,Texas,3,0.0
+Uniform,West,Texas,4,0.0
+Uniform,West,Texas,5,0.0
+Uniform,West,Texas,6,0.0
+Uniform,West,Texas,7,0.0
+Uniform,West,Texas,8,0.0
+Uniform,West,Texas,9,0.0
+Uniform,West,Texas,10,0.0
+Uniform,West,Texas,11,0.0
+Uniform,West,Texas,12,0.0
+Uniform,West,Texas,13,0.0
+Uniform,West,Texas,14,0.0
+Uniform,West,Texas,15,0.0
+Uniform,West,Texas,16,0.0
+Uniform,West,Texas,17,0.0
+Uniform,West,Texas,18,0.0
+Uniform,West,Texas,19,0.0
+Uniform,West,Texas,20,0.0
+Uniform,West,Texas,21,0.0
+Uniform,West,Texas,22,0.0
+Uniform,West,Texas,23,0.0
+Uniform,West,Arizona,0,48000.0
+Uniform,West,Arizona,1,36000.0
+Uniform,West,Arizona,2,24000.0
+Uniform,West,Arizona,3,24000.0
+Uniform,West,Arizona,4,36000.0
+Uniform,West,Arizona,5,60000.0
+Uniform,West,Arizona,6,84000.0
+Uniform,West,Arizona,7,108000.0
+Uniform,West,Arizona,8,110769.23076923078
+Uniform,West,Arizona,9,110769.23076923078
+Uniform,West,Arizona,10,99692.30769230769
+Uniform,West,Arizona,11,99692.30769230769
+Uniform,West,Arizona,12,110769.23076923078
+Uniform,West,Arizona,13,110769.23076923078
+Uniform,West,Arizona,14,110769.23076923078
+Uniform,West,Arizona,15,110769.23076923078
+Uniform,West,Arizona,16,108000.0
+Uniform,West,Arizona,17,108000.0
+Uniform,West,Arizona,18,96000.0
+Uniform,West,Arizona,19,84000.0
+Uniform,West,Arizona,20,72000.0
+Uniform,West,Arizona,21,60000.0
+Uniform,West,Arizona,22,48000.0
+Uniform,West,Arizona,23,48000.0
+Uniform,West,Washington,0,0.0
+Uniform,West,Washington,1,0.0
+Uniform,West,Washington,2,0.0
+Uniform,West,Washington,3,0.0
+Uniform,West,Washington,4,0.0
+Uniform,West,Washington,5,0.0
+Uniform,West,Washington,6,0.0
+Uniform,West,Washington,7,0.0
+Uniform,West,Washington,8,9230.76923076922
+Uniform,West,Washington,9,21230.76923076922
+Uniform,West,Washington,10,44307.69230769231
+Uniform,West,Washington,11,44307.69230769231
+Uniform,West,Washington,12,21230.76923076922
+Uniform,West,Washington,13,21230.76923076922
+Uniform,West,Washington,14,9230.76923076922
+Uniform,West,Washington,15,9230.76923076922
+Uniform,West,Washington,16,0.0
+Uniform,West,Washington,17,0.0
+Uniform,West,Washington,18,0.0
+Uniform,West,Washington,19,0.0
+Uniform,West,Washington,20,0.0
+Uniform,West,Washington,21,0.0
+Uniform,West,Washington,22,0.0
+Uniform,West,Washington,23,0.0
+Random static,East,Virginia,0,0.0
+Random static,East,Virginia,1,0.0
+Random static,East,Virginia,2,0.0
+Random static,East,Virginia,3,0.0
+Random static,East,Virginia,4,0.0
+Random static,East,Virginia,5,0.0
+Random static,East,Virginia,6,2769.2307692314766
+Random static,East,Virginia,7,74769.23076923088
+Random static,East,Virginia,8,110769.23076923045
+Random static,East,Virginia,9,132000.0
+Random static,East,Virginia,10,138461.53846153847
+Random static,East,Virginia,11,138461.53846153847
+Random static,East,Virginia,12,132000.0
+Random static,East,Virginia,13,132000.0
+Random static,East,Virginia,14,110769.23076923045
+Random static,East,Virginia,15,110769.23076923045
+Random static,East,Virginia,16,74769.23076923088
+Random static,East,Virginia,17,74769.23076923088
+Random static,East,Virginia,18,38769.23076923019
+Random static,East,Virginia,19,2769.2307692314766
+Random static,East,Virginia,20,6.550085463703789e-10
+Random static,East,Virginia,21,0.0
+Random static,East,Virginia,22,0.0
+Random static,East,Virginia,23,0.0
+Random static,East,Texas,0,48000.0
+Random static,East,Texas,1,36000.0
+Random static,East,Texas,2,24000.0
+Random static,East,Texas,3,24000.0
+Random static,East,Texas,4,36000.0
+Random static,East,Texas,5,60000.0
+Random static,East,Texas,6,81230.76923076854
+Random static,East,Texas,7,33230.769230769125
+Random static,East,Texas,8,9230.769230769554
+Random static,East,Texas,9,0.0
+Random static,East,Texas,10,5538.461538461532
+Random static,East,Texas,11,5538.461538461532
+Random static,East,Texas,12,0.0
+Random static,East,Texas,13,0.0
+Random static,East,Texas,14,9230.769230769554
+Random static,East,Texas,15,9230.769230769554
+Random static,East,Texas,16,33230.769230769125
+Random static,East,Texas,17,33230.769230769125
+Random static,East,Texas,18,57230.76923076981
+Random static,East,Texas,19,81230.76923076854
+Random static,East,Texas,20,71999.99999999935
+Random static,East,Texas,21,60000.0
+Random static,East,Texas,22,48000.0
+Random static,East,Texas,23,48000.0
+Random static,East,Arizona,0,0.0
+Random static,East,Arizona,1,0.0
+Random static,East,Arizona,2,0.0
+Random static,East,Arizona,3,0.0
+Random static,East,Arizona,4,0.0
+Random static,East,Arizona,5,0.0
+Random static,East,Arizona,6,0.0
+Random static,East,Arizona,7,0.0
+Random static,East,Arizona,8,0.0
+Random static,East,Arizona,9,0.0
+Random static,East,Arizona,10,0.0
+Random static,East,Arizona,11,0.0
+Random static,East,Arizona,12,0.0
+Random static,East,Arizona,13,0.0
+Random static,East,Arizona,14,0.0
+Random static,East,Arizona,15,0.0
+Random static,East,Arizona,16,0.0
+Random static,East,Arizona,17,0.0
+Random static,East,Arizona,18,0.0
+Random static,East,Arizona,19,0.0
+Random static,East,Arizona,20,0.0
+Random static,East,Arizona,21,0.0
+Random static,East,Arizona,22,0.0
+Random static,East,Arizona,23,0.0
+Random static,East,Washington,0,0.0
+Random static,East,Washington,1,0.0
+Random static,East,Washington,2,0.0
+Random static,East,Washington,3,0.0
+Random static,East,Washington,4,0.0
+Random static,East,Washington,5,0.0
+Random static,East,Washington,6,0.0
+Random static,East,Washington,7,0.0
+Random static,East,Washington,8,0.0
+Random static,East,Washington,9,0.0
+Random static,East,Washington,10,0.0
+Random static,East,Washington,11,0.0
+Random static,East,Washington,12,0.0
+Random static,East,Washington,13,0.0
+Random static,East,Washington,14,0.0
+Random static,East,Washington,15,0.0
+Random static,East,Washington,16,0.0
+Random static,East,Washington,17,0.0
+Random static,East,Washington,18,0.0
+Random static,East,Washington,19,0.0
+Random static,East,Washington,20,0.0
+Random static,East,Washington,21,0.0
+Random static,East,Washington,22,0.0
+Random static,East,Washington,23,0.0
+Random static,Central,Virginia,0,0.0
+Random static,Central,Virginia,1,0.0
+Random static,Central,Virginia,2,0.0
+Random static,Central,Virginia,3,0.0
+Random static,Central,Virginia,4,0.0
+Random static,Central,Virginia,5,0.0
+Random static,Central,Virginia,6,0.0
+Random static,Central,Virginia,7,0.0
+Random static,Central,Virginia,8,0.0
+Random static,Central,Virginia,9,6461.538461537027
+Random static,Central,Virginia,10,0.0
+Random static,Central,Virginia,11,0.0
+Random static,Central,Virginia,12,6461.538461537027
+Random static,Central,Virginia,13,6461.538461537027
+Random static,Central,Virginia,14,0.0
+Random static,Central,Virginia,15,0.0
+Random static,Central,Virginia,16,0.0
+Random static,Central,Virginia,17,0.0
+Random static,Central,Virginia,18,0.0
+Random static,Central,Virginia,19,0.0
+Random static,Central,Virginia,20,0.0
+Random static,Central,Virginia,21,0.0
+Random static,Central,Virginia,22,0.0
+Random static,Central,Virginia,23,0.0
+Random static,Central,Texas,0,48000.0
+Random static,Central,Texas,1,36000.0
+Random static,Central,Texas,2,24000.0
+Random static,Central,Texas,3,24000.0
+Random static,Central,Texas,4,36000.0
+Random static,Central,Texas,5,60000.0
+Random static,Central,Texas,6,57230.76923076993
+Random static,Central,Texas,7,105230.76923076934
+Random static,Central,Texas,8,120000.0
+Random static,Central,Texas,9,125538.46153846299
+Random static,Central,Texas,10,132923.07692307694
+Random static,Central,Texas,11,132923.07692307694
+Random static,Central,Texas,12,125538.46153846299
+Random static,Central,Texas,13,125538.46153846299
+Random static,Central,Texas,14,120000.0
+Random static,Central,Texas,15,120000.0
+Random static,Central,Texas,16,105230.76923076934
+Random static,Central,Texas,17,105230.76923076934
+Random static,Central,Texas,18,81230.76923076867
+Random static,Central,Texas,19,57230.76923076993
+Random static,Central,Texas,20,66461.53846153912
+Random static,Central,Texas,21,60000.0
+Random static,Central,Texas,22,48000.0
+Random static,Central,Texas,23,48000.0
+Random static,Central,Arizona,0,0.0
+Random static,Central,Arizona,1,0.0
+Random static,Central,Arizona,2,0.0
+Random static,Central,Arizona,3,0.0
+Random static,Central,Arizona,4,0.0
+Random static,Central,Arizona,5,0.0
+Random static,Central,Arizona,6,0.0
+Random static,Central,Arizona,7,0.0
+Random static,Central,Arizona,8,0.0
+Random static,Central,Arizona,9,0.0
+Random static,Central,Arizona,10,11076.923076923063
+Random static,Central,Arizona,11,11076.923076923063
+Random static,Central,Arizona,12,0.0
+Random static,Central,Arizona,13,0.0
+Random static,Central,Arizona,14,0.0
+Random static,Central,Arizona,15,0.0
+Random static,Central,Arizona,16,0.0
+Random static,Central,Arizona,17,0.0
+Random static,Central,Arizona,18,0.0
+Random static,Central,Arizona,19,0.0
+Random static,Central,Arizona,20,0.0
+Random static,Central,Arizona,21,0.0
+Random static,Central,Arizona,22,0.0
+Random static,Central,Arizona,23,0.0
+Random static,Central,Washington,0,0.0
+Random static,Central,Washington,1,0.0
+Random static,Central,Washington,2,0.0
+Random static,Central,Washington,3,0.0
+Random static,Central,Washington,4,0.0
+Random static,Central,Washington,5,0.0
+Random static,Central,Washington,6,26769.230769230067
+Random static,Central,Washington,7,2769.230769230664
+Random static,Central,Washington,8,0.0
+Random static,Central,Washington,9,0.0
+Random static,Central,Washington,10,0.0
+Random static,Central,Washington,11,0.0
+Random static,Central,Washington,12,0.0
+Random static,Central,Washington,13,0.0
+Random static,Central,Washington,14,0.0
+Random static,Central,Washington,15,0.0
+Random static,Central,Washington,16,2769.230769230664
+Random static,Central,Washington,17,2769.230769230664
+Random static,Central,Washington,18,14769.230769231333
+Random static,Central,Washington,19,26769.230769230067
+Random static,Central,Washington,20,5538.461538460877
+Random static,Central,Washington,21,0.0
+Random static,Central,Washington,22,0.0
+Random static,Central,Washington,23,0.0
+Random static,West,Virginia,0,0.0
+Random static,West,Virginia,1,0.0
+Random static,West,Virginia,2,0.0
+Random static,West,Virginia,3,0.0
+Random static,West,Virginia,4,0.0
+Random static,West,Virginia,5,0.0
+Random static,West,Virginia,6,0.0
+Random static,West,Virginia,7,0.0
+Random static,West,Virginia,8,0.0
+Random static,West,Virginia,9,0.0
+Random static,West,Virginia,10,0.0
+Random static,West,Virginia,11,0.0
+Random static,West,Virginia,12,0.0
+Random static,West,Virginia,13,0.0
+Random static,West,Virginia,14,0.0
+Random static,West,Virginia,15,0.0
+Random static,West,Virginia,16,0.0
+Random static,West,Virginia,17,0.0
+Random static,West,Virginia,18,0.0
+Random static,West,Virginia,19,0.0
+Random static,West,Virginia,20,0.0
+Random static,West,Virginia,21,0.0
+Random static,West,Virginia,22,0.0
+Random static,West,Virginia,23,0.0
+Random static,West,Texas,0,42461.538461538395
+Random static,West,Texas,1,36000.000000000146
+Random static,West,Texas,2,23999.999999999898
+Random static,West,Texas,3,23999.999999999898
+Random static,West,Texas,4,36000.000000000146
+Random static,West,Texas,5,18461.538461538323
+Random static,West,Texas,6,0.0
+Random static,West,Texas,7,0.0
+Random static,West,Texas,8,9230.76923076922
+Random static,West,Texas,9,12923.076923075481
+Random static,West,Texas,10,0.0
+Random static,West,Texas,11,0.0
+Random static,West,Texas,12,12923.076923075481
+Random static,West,Texas,13,12923.076923075481
+Random static,West,Texas,14,9230.76923076922
+Random static,West,Texas,15,9230.76923076922
+Random static,West,Texas,16,0.0
+Random static,West,Texas,17,0.0
+Random static,West,Texas,18,0.0
+Random static,West,Texas,19,0.0
+Random static,West,Texas,20,0.0
+Random static,West,Texas,21,18461.538461538323
+Random static,West,Texas,22,42461.538461538395
+Random static,West,Texas,23,42461.538461538395
+Random static,West,Arizona,0,0.0
+Random static,West,Arizona,1,0.0
+Random static,West,Arizona,2,0.0
+Random static,West,Arizona,3,0.0
+Random static,West,Arizona,4,0.0
+Random static,West,Arizona,5,0.0
+Random static,West,Arizona,6,0.0
+Random static,West,Arizona,7,0.0
+Random static,West,Arizona,8,0.0
+Random static,West,Arizona,9,8307.692307693738
+Random static,West,Arizona,10,33230.76923076878
+Random static,West,Arizona,11,33230.76923076878
+Random static,West,Arizona,12,8307.692307693738
+Random static,West,Arizona,13,8307.692307693738
+Random static,West,Arizona,14,0.0
+Random static,West,Arizona,15,0.0
+Random static,West,Arizona,16,0.0
+Random static,West,Arizona,17,0.0
+Random static,West,Arizona,18,0.0
+Random static,West,Arizona,19,0.0
+Random static,West,Arizona,20,0.0
+Random static,West,Arizona,21,0.0
+Random static,West,Arizona,22,0.0
+Random static,West,Arizona,23,0.0
+Random static,West,Washington,0,5538.4615384616045
+Random static,West,Washington,1,-1.4551915228366852e-10
+Random static,West,Washington,2,1.0186340659856796e-10
+Random static,West,Washington,3,1.0186340659856796e-10
+Random static,West,Washington,4,-1.4551915228366852e-10
+Random static,West,Washington,5,41538.46153846168
+Random static,West,Washington,6,84000.0
+Random static,West,Washington,7,108000.0
+Random static,West,Washington,8,110769.23076923078
+Random static,West,Washington,9,110769.23076923078
+Random static,West,Washington,10,110769.23076923122
+Random static,West,Washington,11,110769.23076923122
+Random static,West,Washington,12,110769.23076923078
+Random static,West,Washington,13,110769.23076923078
+Random static,West,Washington,14,110769.23076923078
+Random static,West,Washington,15,110769.23076923078
+Random static,West,Washington,16,108000.0
+Random static,West,Washington,17,108000.0
+Random static,West,Washington,18,96000.0
+Random static,West,Washington,19,84000.0
+Random static,West,Washington,20,72000.0
+Random static,West,Washington,21,41538.46153846168
+Random static,West,Washington,22,5538.4615384616045
+Random static,West,Washington,23,5538.4615384616045
+Mean static,East,Virginia,0,48000.0
+Mean static,East,Virginia,1,36000.0
+Mean static,East,Virginia,2,24000.0
+Mean static,East,Virginia,3,24000.0
+Mean static,East,Virginia,4,36000.0
+Mean static,East,Virginia,5,60000.0
+Mean static,East,Virginia,6,84000.0
+Mean static,East,Virginia,7,108000.0
+Mean static,East,Virginia,8,120000.0
+Mean static,East,Virginia,9,132000.0
+Mean static,East,Virginia,10,138461.53846153847
+Mean static,East,Virginia,11,138461.53846153847
+Mean static,East,Virginia,12,132000.0
+Mean static,East,Virginia,13,132000.0
+Mean static,East,Virginia,14,120000.0
+Mean static,East,Virginia,15,120000.0
+Mean static,East,Virginia,16,108000.0
+Mean static,East,Virginia,17,108000.0
+Mean static,East,Virginia,18,96000.0
+Mean static,East,Virginia,19,84000.0
+Mean static,East,Virginia,20,72000.0
+Mean static,East,Virginia,21,60000.0
+Mean static,East,Virginia,22,48000.0
+Mean static,East,Virginia,23,48000.0
+Mean static,East,Texas,0,0.0
+Mean static,East,Texas,1,0.0
+Mean static,East,Texas,2,0.0
+Mean static,East,Texas,3,0.0
+Mean static,East,Texas,4,0.0
+Mean static,East,Texas,5,0.0
+Mean static,East,Texas,6,0.0
+Mean static,East,Texas,7,0.0
+Mean static,East,Texas,8,0.0
+Mean static,East,Texas,9,0.0
+Mean static,East,Texas,10,5538.461538461532
+Mean static,East,Texas,11,5538.461538461532
+Mean static,East,Texas,12,0.0
+Mean static,East,Texas,13,0.0
+Mean static,East,Texas,14,0.0
+Mean static,East,Texas,15,0.0
+Mean static,East,Texas,16,0.0
+Mean static,East,Texas,17,0.0
+Mean static,East,Texas,18,0.0
+Mean static,East,Texas,19,0.0
+Mean static,East,Texas,20,0.0
+Mean static,East,Texas,21,0.0
+Mean static,East,Texas,22,0.0
+Mean static,East,Texas,23,0.0
+Mean static,East,Arizona,0,0.0
+Mean static,East,Arizona,1,0.0
+Mean static,East,Arizona,2,0.0
+Mean static,East,Arizona,3,0.0
+Mean static,East,Arizona,4,0.0
+Mean static,East,Arizona,5,0.0
+Mean static,East,Arizona,6,0.0
+Mean static,East,Arizona,7,0.0
+Mean static,East,Arizona,8,0.0
+Mean static,East,Arizona,9,0.0
+Mean static,East,Arizona,10,0.0
+Mean static,East,Arizona,11,0.0
+Mean static,East,Arizona,12,0.0
+Mean static,East,Arizona,13,0.0
+Mean static,East,Arizona,14,0.0
+Mean static,East,Arizona,15,0.0
+Mean static,East,Arizona,16,0.0
+Mean static,East,Arizona,17,0.0
+Mean static,East,Arizona,18,0.0
+Mean static,East,Arizona,19,0.0
+Mean static,East,Arizona,20,0.0
+Mean static,East,Arizona,21,0.0
+Mean static,East,Arizona,22,0.0
+Mean static,East,Arizona,23,0.0
+Mean static,East,Washington,0,0.0
+Mean static,East,Washington,1,0.0
+Mean static,East,Washington,2,0.0
+Mean static,East,Washington,3,0.0
+Mean static,East,Washington,4,0.0
+Mean static,East,Washington,5,0.0
+Mean static,East,Washington,6,0.0
+Mean static,East,Washington,7,0.0
+Mean static,East,Washington,8,0.0
+Mean static,East,Washington,9,0.0
+Mean static,East,Washington,10,0.0
+Mean static,East,Washington,11,0.0
+Mean static,East,Washington,12,0.0
+Mean static,East,Washington,13,0.0
+Mean static,East,Washington,14,0.0
+Mean static,East,Washington,15,0.0
+Mean static,East,Washington,16,0.0
+Mean static,East,Washington,17,0.0
+Mean static,East,Washington,18,0.0
+Mean static,East,Washington,19,0.0
+Mean static,East,Washington,20,0.0
+Mean static,East,Washington,21,0.0
+Mean static,East,Washington,22,0.0
+Mean static,East,Washington,23,0.0
+Mean static,Central,Virginia,0,3.89131994964685e-10
+Mean static,Central,Virginia,1,3.89131994964685e-10
+Mean static,Central,Virginia,2,1.945659974823425e-10
+Mean static,Central,Virginia,3,1.945659974823425e-10
+Mean static,Central,Virginia,4,3.89131994964685e-10
+Mean static,Central,Virginia,5,9230.769230770138
+Mean static,Central,Virginia,6,54461.53846153847
+Mean static,Central,Virginia,7,30461.53846153847
+Mean static,Central,Virginia,8,18461.53846153847
+Mean static,Central,Virginia,9,6461.538461538468
+Mean static,Central,Virginia,10,0.0
+Mean static,Central,Virginia,11,0.0
+Mean static,Central,Virginia,12,6461.538461538468
+Mean static,Central,Virginia,13,6461.538461538468
+Mean static,Central,Virginia,14,18461.53846153847
+Mean static,Central,Virginia,15,18461.53846153847
+Mean static,Central,Virginia,16,30461.53846153847
+Mean static,Central,Virginia,17,30461.53846153847
+Mean static,Central,Virginia,18,42461.53846153847
+Mean static,Central,Virginia,19,54461.53846153847
+Mean static,Central,Virginia,20,33230.769230770165
+Mean static,Central,Virginia,21,9230.769230770138
+Mean static,Central,Virginia,22,3.89131994964685e-10
+Mean static,Central,Virginia,23,3.89131994964685e-10
+Mean static,Central,Texas,0,0.0
+Mean static,Central,Texas,1,0.0
+Mean static,Central,Texas,2,0.0
+Mean static,Central,Texas,3,0.0
+Mean static,Central,Texas,4,0.0
+Mean static,Central,Texas,5,0.0
+Mean static,Central,Texas,6,2769.230769230478
+Mean static,Central,Texas,7,74769.23076923036
+Mean static,Central,Texas,8,101538.46153846153
+Mean static,Central,Texas,9,125538.46153846153
+Mean static,Central,Texas,10,132923.07692307694
+Mean static,Central,Texas,11,132923.07692307694
+Mean static,Central,Texas,12,125538.46153846153
+Mean static,Central,Texas,13,125538.46153846153
+Mean static,Central,Texas,14,101538.46153846153
+Mean static,Central,Texas,15,101538.46153846153
+Mean static,Central,Texas,16,74769.23076923036
+Mean static,Central,Texas,17,74769.23076923036
+Mean static,Central,Texas,18,38769.23076923053
+Mean static,Central,Texas,19,2769.230769230478
+Mean static,Central,Texas,20,0.0
+Mean static,Central,Texas,21,0.0
+Mean static,Central,Texas,22,0.0
+Mean static,Central,Texas,23,0.0
+Mean static,Central,Arizona,0,0.0
+Mean static,Central,Arizona,1,0.0
+Mean static,Central,Arizona,2,0.0
+Mean static,Central,Arizona,3,0.0
+Mean static,Central,Arizona,4,0.0
+Mean static,Central,Arizona,5,0.0
+Mean static,Central,Arizona,6,0.0
+Mean static,Central,Arizona,7,0.0
+Mean static,Central,Arizona,8,0.0
+Mean static,Central,Arizona,9,0.0
+Mean static,Central,Arizona,10,11076.923076923063
+Mean static,Central,Arizona,11,11076.923076923063
+Mean static,Central,Arizona,12,0.0
+Mean static,Central,Arizona,13,0.0
+Mean static,Central,Arizona,14,0.0
+Mean static,Central,Arizona,15,0.0
+Mean static,Central,Arizona,16,0.0
+Mean static,Central,Arizona,17,0.0
+Mean static,Central,Arizona,18,0.0
+Mean static,Central,Arizona,19,0.0
+Mean static,Central,Arizona,20,0.0
+Mean static,Central,Arizona,21,0.0
+Mean static,Central,Arizona,22,0.0
+Mean static,Central,Arizona,23,0.0
+Mean static,Central,Washington,0,47999.999999999614
+Mean static,Central,Washington,1,35999.999999999614
+Mean static,Central,Washington,2,23999.999999999807
+Mean static,Central,Washington,3,23999.999999999807
+Mean static,Central,Washington,4,35999.999999999614
+Mean static,Central,Washington,5,50769.230769229864
+Mean static,Central,Washington,6,26769.230769231053
+Mean static,Central,Washington,7,2769.2307692311733
+Mean static,Central,Washington,8,0.0
+Mean static,Central,Washington,9,0.0
+Mean static,Central,Washington,10,0.0
+Mean static,Central,Washington,11,0.0
+Mean static,Central,Washington,12,0.0
+Mean static,Central,Washington,13,0.0
+Mean static,Central,Washington,14,0.0
+Mean static,Central,Washington,15,0.0
+Mean static,Central,Washington,16,2769.2307692311733
+Mean static,Central,Washington,17,2769.2307692311733
+Mean static,Central,Washington,18,14769.230769230999
+Mean static,Central,Washington,19,26769.230769231053
+Mean static,Central,Washington,20,38769.230769229835
+Mean static,Central,Washington,21,50769.230769229864
+Mean static,Central,Washington,22,47999.999999999614
+Mean static,Central,Washington,23,47999.999999999614
+Mean static,West,Virginia,0,0.0
+Mean static,West,Virginia,1,0.0
+Mean static,West,Virginia,2,0.0
+Mean static,West,Virginia,3,0.0
+Mean static,West,Virginia,4,0.0
+Mean static,West,Virginia,5,0.0
+Mean static,West,Virginia,6,0.0
+Mean static,West,Virginia,7,0.0
+Mean static,West,Virginia,8,0.0
+Mean static,West,Virginia,9,0.0
+Mean static,West,Virginia,10,0.0
+Mean static,West,Virginia,11,0.0
+Mean static,West,Virginia,12,0.0
+Mean static,West,Virginia,13,0.0
+Mean static,West,Virginia,14,0.0
+Mean static,West,Virginia,15,0.0
+Mean static,West,Virginia,16,0.0
+Mean static,West,Virginia,17,0.0
+Mean static,West,Virginia,18,0.0
+Mean static,West,Virginia,19,0.0
+Mean static,West,Virginia,20,0.0
+Mean static,West,Virginia,21,0.0
+Mean static,West,Virginia,22,0.0
+Mean static,West,Virginia,23,0.0
+Mean static,West,Texas,0,0.0
+Mean static,West,Texas,1,0.0
+Mean static,West,Texas,2,0.0
+Mean static,West,Texas,3,0.0
+Mean static,West,Texas,4,0.0
+Mean static,West,Texas,5,0.0
+Mean static,West,Texas,6,0.0
+Mean static,West,Texas,7,0.0
+Mean static,West,Texas,8,9230.769230771226
+Mean static,West,Texas,9,12923.076923078414
+Mean static,West,Texas,10,0.0
+Mean static,West,Texas,11,0.0
+Mean static,West,Texas,12,12923.076923078414
+Mean static,West,Texas,13,12923.076923078414
+Mean static,West,Texas,14,9230.769230771226
+Mean static,West,Texas,15,9230.769230771226
+Mean static,West,Texas,16,0.0
+Mean static,West,Texas,17,0.0
+Mean static,West,Texas,18,0.0
+Mean static,West,Texas,19,0.0
+Mean static,West,Texas,20,0.0
+Mean static,West,Texas,21,0.0
+Mean static,West,Texas,22,0.0
+Mean static,West,Texas,23,0.0
+Mean static,West,Arizona,0,0.0
+Mean static,West,Arizona,1,0.0
+Mean static,West,Arizona,2,0.0
+Mean static,West,Arizona,3,0.0
+Mean static,West,Arizona,4,0.0
+Mean static,West,Arizona,5,0.0
+Mean static,West,Arizona,6,0.0
+Mean static,West,Arizona,7,0.0
+Mean static,West,Arizona,8,-2.0063453121110797e-09
+Mean static,West,Arizona,9,8307.692307690806
+Mean static,West,Arizona,10,33230.76923076864
+Mean static,West,Arizona,11,33230.76923076864
+Mean static,West,Arizona,12,8307.692307690806
+Mean static,West,Arizona,13,8307.692307690806
+Mean static,West,Arizona,14,-2.0063453121110797e-09
+Mean static,West,Arizona,15,-2.0063453121110797e-09
+Mean static,West,Arizona,16,0.0
+Mean static,West,Arizona,17,0.0
+Mean static,West,Arizona,18,0.0
+Mean static,West,Arizona,19,0.0
+Mean static,West,Arizona,20,0.0
+Mean static,West,Arizona,21,0.0
+Mean static,West,Arizona,22,0.0
+Mean static,West,Arizona,23,0.0
+Mean static,West,Washington,0,48000.0
+Mean static,West,Washington,1,36000.0
+Mean static,West,Washington,2,24000.0
+Mean static,West,Washington,3,24000.0
+Mean static,West,Washington,4,36000.0
+Mean static,West,Washington,5,60000.0
+Mean static,West,Washington,6,84000.0
+Mean static,West,Washington,7,108000.0
+Mean static,West,Washington,8,110769.23076923078
+Mean static,West,Washington,9,110769.23076923078
+Mean static,West,Washington,10,110769.23076923136
+Mean static,West,Washington,11,110769.23076923136
+Mean static,West,Washington,12,110769.23076923078
+Mean static,West,Washington,13,110769.23076923078
+Mean static,West,Washington,14,110769.23076923078
+Mean static,West,Washington,15,110769.23076923078
+Mean static,West,Washington,16,108000.0
+Mean static,West,Washington,17,108000.0
+Mean static,West,Washington,18,96000.0
+Mean static,West,Washington,19,84000.0
+Mean static,West,Washington,20,72000.0
+Mean static,West,Washington,21,60000.0
+Mean static,West,Washington,22,48000.0
+Mean static,West,Washington,23,48000.0
+Climate-aware,East,Virginia,0,48000.0
+Climate-aware,East,Virginia,1,36000.0
+Climate-aware,East,Virginia,2,24000.0
+Climate-aware,East,Virginia,3,24000.0
+Climate-aware,East,Virginia,4,36000.0
+Climate-aware,East,Virginia,5,60000.0
+Climate-aware,East,Virginia,6,84000.0
+Climate-aware,East,Virginia,7,108000.0
+Climate-aware,East,Virginia,8,120000.0
+Climate-aware,East,Virginia,9,132000.0
+Climate-aware,East,Virginia,10,138461.53846153847
+Climate-aware,East,Virginia,11,138461.53846153847
+Climate-aware,East,Virginia,12,132000.0
+Climate-aware,East,Virginia,13,132000.0
+Climate-aware,East,Virginia,14,120000.0
+Climate-aware,East,Virginia,15,120000.0
+Climate-aware,East,Virginia,16,108000.0
+Climate-aware,East,Virginia,17,108000.0
+Climate-aware,East,Virginia,18,96000.0
+Climate-aware,East,Virginia,19,84000.0
+Climate-aware,East,Virginia,20,72000.0
+Climate-aware,East,Virginia,21,60000.0
+Climate-aware,East,Virginia,22,48000.0
+Climate-aware,East,Virginia,23,48000.0
+Climate-aware,East,Texas,0,0.0
+Climate-aware,East,Texas,1,0.0
+Climate-aware,East,Texas,2,0.0
+Climate-aware,East,Texas,3,0.0
+Climate-aware,East,Texas,4,0.0
+Climate-aware,East,Texas,5,0.0
+Climate-aware,East,Texas,6,0.0
+Climate-aware,East,Texas,7,0.0
+Climate-aware,East,Texas,8,0.0
+Climate-aware,East,Texas,9,0.0
+Climate-aware,East,Texas,10,5538.461538461532
+Climate-aware,East,Texas,11,5538.461538461532
+Climate-aware,East,Texas,12,0.0
+Climate-aware,East,Texas,13,0.0
+Climate-aware,East,Texas,14,0.0
+Climate-aware,East,Texas,15,0.0
+Climate-aware,East,Texas,16,0.0
+Climate-aware,East,Texas,17,0.0
+Climate-aware,East,Texas,18,0.0
+Climate-aware,East,Texas,19,0.0
+Climate-aware,East,Texas,20,0.0
+Climate-aware,East,Texas,21,0.0
+Climate-aware,East,Texas,22,0.0
+Climate-aware,East,Texas,23,0.0
+Climate-aware,East,Arizona,0,0.0
+Climate-aware,East,Arizona,1,0.0
+Climate-aware,East,Arizona,2,0.0
+Climate-aware,East,Arizona,3,0.0
+Climate-aware,East,Arizona,4,0.0
+Climate-aware,East,Arizona,5,0.0
+Climate-aware,East,Arizona,6,0.0
+Climate-aware,East,Arizona,7,0.0
+Climate-aware,East,Arizona,8,0.0
+Climate-aware,East,Arizona,9,0.0
+Climate-aware,East,Arizona,10,0.0
+Climate-aware,East,Arizona,11,0.0
+Climate-aware,East,Arizona,12,0.0
+Climate-aware,East,Arizona,13,0.0
+Climate-aware,East,Arizona,14,0.0
+Climate-aware,East,Arizona,15,0.0
+Climate-aware,East,Arizona,16,0.0
+Climate-aware,East,Arizona,17,0.0
+Climate-aware,East,Arizona,18,0.0
+Climate-aware,East,Arizona,19,0.0
+Climate-aware,East,Arizona,20,0.0
+Climate-aware,East,Arizona,21,0.0
+Climate-aware,East,Arizona,22,0.0
+Climate-aware,East,Arizona,23,0.0
+Climate-aware,East,Washington,0,0.0
+Climate-aware,East,Washington,1,0.0
+Climate-aware,East,Washington,2,0.0
+Climate-aware,East,Washington,3,0.0
+Climate-aware,East,Washington,4,0.0
+Climate-aware,East,Washington,5,0.0
+Climate-aware,East,Washington,6,0.0
+Climate-aware,East,Washington,7,0.0
+Climate-aware,East,Washington,8,0.0
+Climate-aware,East,Washington,9,0.0
+Climate-aware,East,Washington,10,0.0
+Climate-aware,East,Washington,11,0.0
+Climate-aware,East,Washington,12,0.0
+Climate-aware,East,Washington,13,0.0
+Climate-aware,East,Washington,14,0.0
+Climate-aware,East,Washington,15,0.0
+Climate-aware,East,Washington,16,0.0
+Climate-aware,East,Washington,17,0.0
+Climate-aware,East,Washington,18,0.0
+Climate-aware,East,Washington,19,0.0
+Climate-aware,East,Washington,20,0.0
+Climate-aware,East,Washington,21,0.0
+Climate-aware,East,Washington,22,0.0
+Climate-aware,East,Washington,23,0.0
+Climate-aware,Central,Virginia,0,-4.1576900652476815e-10
+Climate-aware,Central,Virginia,1,-0.0
+Climate-aware,Central,Virginia,2,-0.0
+Climate-aware,Central,Virginia,3,-2.042374067139219e-10
+Climate-aware,Central,Virginia,4,-0.0
+Climate-aware,Central,Virginia,5,9230.769230768583
+Climate-aware,Central,Virginia,6,54461.53846153847
+Climate-aware,Central,Virginia,7,30461.53846153847
+Climate-aware,Central,Virginia,8,18461.53846153847
+Climate-aware,Central,Virginia,9,6461.538461538468
+Climate-aware,Central,Virginia,10,0.0
+Climate-aware,Central,Virginia,11,0.0
+Climate-aware,Central,Virginia,12,6461.538461538468
+Climate-aware,Central,Virginia,13,6461.538461538468
+Climate-aware,Central,Virginia,14,18461.53846153847
+Climate-aware,Central,Virginia,15,18461.53846153847
+Climate-aware,Central,Virginia,16,30461.53846153847
+Climate-aware,Central,Virginia,17,30461.53846153847
+Climate-aware,Central,Virginia,18,42461.53846153847
+Climate-aware,Central,Virginia,19,54461.53846153847
+Climate-aware,Central,Virginia,20,33230.76923076948
+Climate-aware,Central,Virginia,21,9230.769230769074
+Climate-aware,Central,Virginia,22,-0.0
+Climate-aware,Central,Virginia,23,3.657025816552926e-10
+Climate-aware,Central,Texas,0,0.0
+Climate-aware,Central,Texas,1,0.0
+Climate-aware,Central,Texas,2,0.0
+Climate-aware,Central,Texas,3,0.0
+Climate-aware,Central,Texas,4,0.0
+Climate-aware,Central,Texas,5,0.0
+Climate-aware,Central,Texas,6,2769.2307692313643
+Climate-aware,Central,Texas,7,74769.23076923071
+Climate-aware,Central,Texas,8,101538.46153846153
+Climate-aware,Central,Texas,9,125538.46153846153
+Climate-aware,Central,Texas,10,132923.07692307694
+Climate-aware,Central,Texas,11,132923.07692307694
+Climate-aware,Central,Texas,12,125538.46153846153
+Climate-aware,Central,Texas,13,125538.46153846153
+Climate-aware,Central,Texas,14,101538.46153846153
+Climate-aware,Central,Texas,15,101538.46153846153
+Climate-aware,Central,Texas,16,74769.23076923088
+Climate-aware,Central,Texas,17,74769.23076923053
+Climate-aware,Central,Texas,18,38769.23076923072
+Climate-aware,Central,Texas,19,2769.2307692304016
+Climate-aware,Central,Texas,20,0.0
+Climate-aware,Central,Texas,21,0.0
+Climate-aware,Central,Texas,22,0.0
+Climate-aware,Central,Texas,23,0.0
+Climate-aware,Central,Arizona,0,0.0
+Climate-aware,Central,Arizona,1,0.0
+Climate-aware,Central,Arizona,2,0.0
+Climate-aware,Central,Arizona,3,0.0
+Climate-aware,Central,Arizona,4,0.0
+Climate-aware,Central,Arizona,5,0.0
+Climate-aware,Central,Arizona,6,0.0
+Climate-aware,Central,Arizona,7,0.0
+Climate-aware,Central,Arizona,8,0.0
+Climate-aware,Central,Arizona,9,0.0
+Climate-aware,Central,Arizona,10,11076.923076923063
+Climate-aware,Central,Arizona,11,11076.923076923063
+Climate-aware,Central,Arizona,12,0.0
+Climate-aware,Central,Arizona,13,0.0
+Climate-aware,Central,Arizona,14,0.0
+Climate-aware,Central,Arizona,15,0.0
+Climate-aware,Central,Arizona,16,0.0
+Climate-aware,Central,Arizona,17,0.0
+Climate-aware,Central,Arizona,18,0.0
+Climate-aware,Central,Arizona,19,0.0
+Climate-aware,Central,Arizona,20,0.0
+Climate-aware,Central,Arizona,21,0.0
+Climate-aware,Central,Arizona,22,0.0
+Climate-aware,Central,Arizona,23,0.0
+Climate-aware,Central,Washington,0,48000.000000000415
+Climate-aware,Central,Washington,1,36000.0
+Climate-aware,Central,Washington,2,24000.0
+Climate-aware,Central,Washington,3,24000.000000000204
+Climate-aware,Central,Washington,4,36000.0
+Climate-aware,Central,Washington,5,50769.23076923142
+Climate-aware,Central,Washington,6,26769.23076923017
+Climate-aware,Central,Washington,7,2769.230769230824
+Climate-aware,Central,Washington,8,0.0
+Climate-aware,Central,Washington,9,0.0
+Climate-aware,Central,Washington,10,0.0
+Climate-aware,Central,Washington,11,0.0
+Climate-aware,Central,Washington,12,0.0
+Climate-aware,Central,Washington,13,0.0
+Climate-aware,Central,Washington,14,0.0
+Climate-aware,Central,Washington,15,0.0
+Climate-aware,Central,Washington,16,2769.2307692306495
+Climate-aware,Central,Washington,17,2769.2307692309987
+Climate-aware,Central,Washington,18,14769.23076923081
+Climate-aware,Central,Washington,19,26769.23076923113
+Climate-aware,Central,Washington,20,38769.23076923052
+Climate-aware,Central,Washington,21,50769.230769230926
+Climate-aware,Central,Washington,22,48000.0
+Climate-aware,Central,Washington,23,47999.999999999636
+Climate-aware,West,Virginia,0,0.0
+Climate-aware,West,Virginia,1,0.0
+Climate-aware,West,Virginia,2,0.0
+Climate-aware,West,Virginia,3,0.0
+Climate-aware,West,Virginia,4,0.0
+Climate-aware,West,Virginia,5,0.0
+Climate-aware,West,Virginia,6,0.0
+Climate-aware,West,Virginia,7,0.0
+Climate-aware,West,Virginia,8,0.0
+Climate-aware,West,Virginia,9,0.0
+Climate-aware,West,Virginia,10,0.0
+Climate-aware,West,Virginia,11,0.0
+Climate-aware,West,Virginia,12,0.0
+Climate-aware,West,Virginia,13,0.0
+Climate-aware,West,Virginia,14,0.0
+Climate-aware,West,Virginia,15,0.0
+Climate-aware,West,Virginia,16,0.0
+Climate-aware,West,Virginia,17,0.0
+Climate-aware,West,Virginia,18,0.0
+Climate-aware,West,Virginia,19,0.0
+Climate-aware,West,Virginia,20,0.0
+Climate-aware,West,Virginia,21,0.0
+Climate-aware,West,Virginia,22,0.0
+Climate-aware,West,Virginia,23,0.0
+Climate-aware,West,Texas,0,0.0
+Climate-aware,West,Texas,1,0.0
+Climate-aware,West,Texas,2,0.0
+Climate-aware,West,Texas,3,0.0
+Climate-aware,West,Texas,4,0.0
+Climate-aware,West,Texas,5,0.0
+Climate-aware,West,Texas,6,0.0
+Climate-aware,West,Texas,7,0.0
+Climate-aware,West,Texas,8,9230.769230768678
+Climate-aware,West,Texas,9,12923.076923078164
+Climate-aware,West,Texas,10,0.0
+Climate-aware,West,Texas,11,0.0
+Climate-aware,West,Texas,12,12923.076923076966
+Climate-aware,West,Texas,13,12923.076923070124
+Climate-aware,West,Texas,14,9230.769230767577
+Climate-aware,West,Texas,15,9230.769230765369
+Climate-aware,West,Texas,16,0.0
+Climate-aware,West,Texas,17,0.0
+Climate-aware,West,Texas,18,0.0
+Climate-aware,West,Texas,19,0.0
+Climate-aware,West,Texas,20,0.0
+Climate-aware,West,Texas,21,0.0
+Climate-aware,West,Texas,22,0.0
+Climate-aware,West,Texas,23,0.0
+Climate-aware,West,Arizona,0,0.0
+Climate-aware,West,Arizona,1,0.0
+Climate-aware,West,Arizona,2,0.0
+Climate-aware,West,Arizona,3,0.0
+Climate-aware,West,Arizona,4,0.0
+Climate-aware,West,Arizona,5,0.0
+Climate-aware,West,Arizona,6,0.0
+Climate-aware,West,Arizona,7,0.0
+Climate-aware,West,Arizona,8,5.420588422566652e-10
+Climate-aware,West,Arizona,9,8307.692307691055
+Climate-aware,West,Arizona,10,33230.76923076956
+Climate-aware,West,Arizona,11,33230.769230769016
+Climate-aware,West,Arizona,12,8307.692307692254
+Climate-aware,West,Arizona,13,8307.692307699095
+Climate-aware,West,Arizona,14,1.6425474314019084e-09
+Climate-aware,West,Arizona,15,3.850800567306578e-09
+Climate-aware,West,Arizona,16,0.0
+Climate-aware,West,Arizona,17,0.0
+Climate-aware,West,Arizona,18,0.0
+Climate-aware,West,Arizona,19,0.0
+Climate-aware,West,Arizona,20,0.0
+Climate-aware,West,Arizona,21,0.0
+Climate-aware,West,Arizona,22,0.0
+Climate-aware,West,Arizona,23,0.0
+Climate-aware,West,Washington,0,48000.0
+Climate-aware,West,Washington,1,36000.0
+Climate-aware,West,Washington,2,24000.0
+Climate-aware,West,Washington,3,24000.0
+Climate-aware,West,Washington,4,36000.0
+Climate-aware,West,Washington,5,60000.0
+Climate-aware,West,Washington,6,84000.0
+Climate-aware,West,Washington,7,108000.0
+Climate-aware,West,Washington,8,110769.23076923078
+Climate-aware,West,Washington,9,110769.23076923078
+Climate-aware,West,Washington,10,110769.23076923043
+Climate-aware,West,Washington,11,110769.23076923098
+Climate-aware,West,Washington,12,110769.23076923078
+Climate-aware,West,Washington,13,110769.23076923078
+Climate-aware,West,Washington,14,110769.23076923078
+Climate-aware,West,Washington,15,110769.23076923078
+Climate-aware,West,Washington,16,108000.0
+Climate-aware,West,Washington,17,108000.0
+Climate-aware,West,Washington,18,96000.0
+Climate-aware,West,Washington,19,84000.0
+Climate-aware,West,Washington,20,72000.0
+Climate-aware,West,Washington,21,60000.0
+Climate-aware,West,Washington,22,48000.0
+Climate-aware,West,Washington,23,48000.0

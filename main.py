@@ -120,7 +120,16 @@ def generate_pue(mode, datacenters, hours, temp_wb, seed=42):
             ]
             for i in datacenters
         }
-
+    elif mode == "mean_static":
+        return {
+        i: [
+            np.mean([
+                1.05 + 0.005 * temp_wb[i][t]
+                for t in hours
+            ])
+        ] * len(hours)
+        for i in datacenters
+    }
     else:
         raise ValueError("Unknown PUE model")
 pue_model = generate_pue(
